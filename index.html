@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeDrive | Premium Cars</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar / Filter Panel -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h1>LuxeDrive</h1>
+            </div>
+
+            <div class="filter-section">
+                <h3>Car Type</h3>
+                <div id="category-filters" class="filter-group">
+                    <!-- Categories injected here -->
+                    <div class="skeleton-filter"></div>
+                    <div class="skeleton-filter"></div>
+                    <div class="skeleton-filter"></div>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Performance</h3>
+                <div class="filter-group">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="filter-eco">
+                        <span class="checkmark"></span>
+                        Eco / Electric
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="filter-sport">
+                        <span class="checkmark"></span>
+                        Sport Package
+                    </label>
+                </div>
+
+                <h3>Horsepower Class</h3>
+                <div class="input-group">
+                    <input type="number" id="filter-hpx" placeholder="Min HP" min="0">
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-bar">
+                <h2>Showroom</h2>
+                <div class="view-options">
+                    <!-- Future: Grid/List Toggle -->
+                </div>
+            </header>
+
+            <div id="car-grid" class="car-grid">
+                <!-- Cars injected here -->
+                <div class="loading-state">Loading Showroom...</div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
